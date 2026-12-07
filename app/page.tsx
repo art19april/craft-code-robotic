@@ -19,14 +19,19 @@ const EN_TRANSLATIONS: Record<string, string> = {
   "ทดลองเรียนฟรี": "Free Trial",
   "เปิดเมนู": "Open menu",
   "เมนู": "Menu",
-  "ปลดล็อกศักยภาพ": "Unlock Potential",
-  "สู่อนาคตแห่งนวัตกรรม": "For a Future of Innovation",
-  "Coding · Robotics · Game Design · AI และการประยุกต์ใช้ในธุรกิจ ผ่านการลงมือทำจริง เพื่อพัฒนาความคิดเชิงตรรกะ ความคิดสร้างสรรค์ การแก้ปัญหา และความมั่นใจ": "Coding · Robotics · Game Design · AI and real-world business applications through hands-on projects that build logical thinking, creativity, problem-solving and confidence.",
-  "สมัครทดลองเรียนฟรี ": "Book a Free Trial ",
-  "ดู Roadmap ": "Explore the Roadmap ",
-  "จุดเด่น Craft Code": "Craft Code highlights",
-  "เส้นทางตามวัยและเป้าหมาย": "Paths for every age and goal",
-  "Foundation ถึง Leadership": "Foundation to Leadership",
+  "ทดลองเรียนฟรีที่เซ็นทรัลแจ้งวัฒนะ ชั้น 7": "Free trial at Central Chaengwattana, Floor 7",
+  "คาบแรกก็": "From the very first class,",
+  "ลงมือสร้างได้": "kids get to create",
+  "ลองเขียนโค้ด สร้างเกม หรือสั่งหุ่นยนต์ให้ทำงานด้วยตัวเอง ครูช่วยเลือกกิจกรรมให้เหมาะกับวัยและพื้นฐาน เริ่มได้แม้ไม่เคยเรียนโค้ดดิ้ง": "Try coding, build a game or make a robot move. Our teachers choose activities for your child’s age and experience. Beginners are welcome.",
+  "เช็กรอบทดลองฟรีทาง LINE": "Check free trial times on LINE",
+  "ดูตัวอย่างตามวัย": "Explore activities by age",
+  "แจ้งอายุลูก สิ่งที่สนใจ และวันที่สะดวก ทีมจะเช็กรอบให้ก่อนยืนยันนัด": "Tell us your child’s age, interests and preferred day. Our team will check available times before confirming.",
+  "ลูกจะได้ลองทำอะไร?": "What could your child try?",
+  "ตัวอย่างกิจกรรมสำหรับผู้เริ่มต้น ครูจะเลือกโจทย์ตามวัยและพื้นฐานของเด็กแต่ละคน": "These are sample activities for beginners. Teachers choose a challenge that fits your child’s age and experience.",
+  "เรียงบล็อกภาพให้หุ่นยนต์เดินตามเส้นทาง แล้วลองแก้คำสั่งเมื่อไปผิดทาง": "Arrange picture blocks to guide a robot along a path, then change the instructions if it goes the wrong way.",
+  "สั่งตัวละครให้ขยับด้วยบล็อกคำสั่ง แล้วลองเพิ่มกติกาให้เป็นเกมของตัวเอง": "Use coding blocks to make a character move, then add a rule to make a game of your own.",
+  "ลองพิมพ์คำสั่งและสร้างโปรแกรมตอบโต้สั้น ๆ เช่น เกมทายคำ": "Write your first commands and make a short interactive program, such as a word guessing game.",
+  "ดูหลักสูตรทั้งหมด": "View all courses",
   "นักเรียน Craft Code ร่วมกิจกรรมหุ่นยนต์": "Craft Code students taking part in a robotics activity",
   "เรียนให้สนุก": "Learn with Joy",
   "เติบโตให้ไกล": "Grow with Purpose",
@@ -594,23 +599,19 @@ export default function Home() {
         </details>
       </nav>
 
-      <section className="hero" id="top">
+      <section className="hero parent-hero" id="top">
         <div className="stars" aria-hidden="true" /><div className="hero-orbit orbit-one" aria-hidden="true" /><div className="hero-orbit orbit-two" aria-hidden="true" />
         <div className="hero-hud hud-left" aria-hidden="true"><span>SYS.CRAFT</span><b>CORE ONLINE</b></div>
         <div className="hero-hud hud-right" aria-hidden="true"><span>MISSION 2026</span><b>FUTURE READY</b></div>
         <div className="hero-copy">
-          <div className="eyebrow"><span /> UPDATED CURRICULUM · MAY 2026</div>
-          <h1>ปลดล็อกศักยภาพ<em>สู่อนาคตแห่งนวัตกรรม</em></h1>
-          <p>Coding · Robotics · Game Design · AI และการประยุกต์ใช้ในธุรกิจ ผ่านการลงมือทำจริง เพื่อพัฒนาความคิดเชิงตรรกะ ความคิดสร้างสรรค์ การแก้ปัญหา และความมั่นใจ</p>
+          <div className="eyebrow"><span /> ทดลองเรียนฟรีที่เซ็นทรัลแจ้งวัฒนะ ชั้น 7</div>
+          <h1>คาบแรกก็<em>ลงมือสร้างได้</em></h1>
+          <p>ลองเขียนโค้ด สร้างเกม หรือสั่งหุ่นยนต์ให้ทำงานด้วยตัวเอง ครูช่วยเลือกกิจกรรมให้เหมาะกับวัยและพื้นฐาน เริ่มได้แม้ไม่เคยเรียนโค้ดดิ้ง</p>
           <div className="hero-actions">
-            <a className="primary-button" href={LINE_URL} target="_blank" rel="noreferrer">สมัครทดลองเรียนฟรี <span>↗</span></a>
-            <a className="text-link" href="#programs">ดู Roadmap <span>↓</span></a>
+            <a className="primary-button" href={LINE_URL} target="_blank" rel="noreferrer">เช็กรอบทดลองฟรีทาง LINE</a>
+            <a className="text-link" href="#trial-activities">ดูตัวอย่างตามวัย</a>
           </div>
-          <div className="hero-proof" aria-label="จุดเด่น Craft Code">
-            <div><strong>3–18+</strong><span>เส้นทางตามวัยและเป้าหมาย</span></div>
-            <div><strong>4 TRACKS</strong><span>Foundation ถึง Leadership</span></div>
-            <div><strong>PBL</strong><span>Project-Based Learning</span></div>
-          </div>
+          <p className="trial-next-step">แจ้งอายุลูก สิ่งที่สนใจ และวันที่สะดวก ทีมจะเช็กรอบให้ก่อนยืนยันนัด</p>
         </div>
         <div className="hero-visual">
           <div className="portal-frame"><img src="/images/craft-code-community.jpeg" alt="นักเรียน Craft Code ร่วมกิจกรรมหุ่นยนต์" /><span className="portal-label">UNLOCKING POTENTIAL THROUGH CODING & INNOVATION</span></div>
@@ -618,6 +619,31 @@ export default function Home() {
           <div className="floating-card card-bottom"><b>AI LITERACY</b><small>create · work · lead</small></div>
         </div>
         <div className="horizon" aria-hidden="true" />
+      </section>
+
+      <section className="trial-activities" id="trial-activities" aria-labelledby="trial-activities-title">
+        <div className="trial-activities-heading">
+          <div className="section-kicker light">FIRST CLASS</div>
+          <h2 id="trial-activities-title">ลูกจะได้ลองทำอะไร?</h2>
+          <p>ตัวอย่างกิจกรรมสำหรับผู้เริ่มต้น ครูจะเลือกโจทย์ตามวัยและพื้นฐานของเด็กแต่ละคน</p>
+        </div>
+        <div className="trial-activity-grid">
+          {[
+            ["4–6 ปี", "Icon Block Coding", "เรียงบล็อกภาพให้หุ่นยนต์เดินตามเส้นทาง แล้วลองแก้คำสั่งเมื่อไปผิดทาง"],
+            ["6–9 ปี", "Scratch Coding", "สั่งตัวละครให้ขยับด้วยบล็อกคำสั่ง แล้วลองเพิ่มกติกาให้เป็นเกมของตัวเอง"],
+            ["10–15 ปี", "Python Coding", "ลองพิมพ์คำสั่งและสร้างโปรแกรมตอบโต้สั้น ๆ เช่น เกมทายคำ"],
+          ].map(([age, course, project]) => (
+            <article className="trial-activity" key={course}>
+              <span className="trial-age">{age}</span>
+              <h3>{course}</h3>
+              <p>{project}</p>
+            </article>
+          ))}
+        </div>
+        <div className="trial-activities-links">
+          <a className="primary-button" href={LINE_URL} target="_blank" rel="noreferrer">เช็กรอบทดลองฟรีทาง LINE</a>
+          <a className="text-link" href="#programs">ดูหลักสูตรทั้งหมด</a>
+        </div>
       </section>
 
       <section className="manifesto" id="why">
