@@ -507,3 +507,35 @@ footer { position: relative; display: grid; grid-template-columns: 1fr 1fr auto;
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Parent-first entry point; keep the existing program and contact sections. */
+.parent-hero { min-height: min(780px, 100svh); padding-block: 146px 86px; gap: clamp(32px, 5vw, 60px); }
+.parent-hero .hero-visual { width: 100%; max-width: 620px; }
+.parent-hero h1 { font-size: clamp(46px, 6.3vw, 88px); line-height: 1.1; margin-block: 22px 20px; }
+.parent-hero h1 em { margin-top: .09em; }
+.parent-hero .eyebrow { line-height: 1.5; letter-spacing: .03em; }
+.parent-hero .hero-actions { gap: 18px 24px; flex-wrap: wrap; margin-top: 26px; }
+.parent-hero .text-link, .trial-activities .text-link { text-underline-offset: .3em; text-decoration: underline; }
+.parent-hero .trial-next-step { font-size: .9rem; max-width: 39ch; line-height: 1.55; margin-top: 16px; }
+.trial-activities { padding: clamp(52px, 7vw, 104px) max(6vw, 24px); background: linear-gradient(155deg, #0d1635, #0a1026 78%); color: #fff; scroll-margin-top: 110px; }
+.trial-activities-heading { max-width: 60ch; }
+.trial-activities h2 { margin: 16px 0 12px; font-size: clamp(32px, 4.5vw, 58px); line-height: 1.15; }
+.trial-activities p { color: #c5cce0; font-size: 1rem; line-height: 1.65; }
+.trial-activity-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 30px; }
+.trial-activity { border: 1px solid #405278; border-radius: 16px; background: #131e3d; padding: 24px; }
+.trial-age { display: inline-block; color: #ffdb68; font-weight: 700; font-size: .95rem; }
+.trial-activity h3 { font-size: 1.35rem; margin: 10px 0 5px; }
+.trial-activity p { margin: 0; }
+.trial-activities-links { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; margin-top: 26px; }
+@media (max-width: 1050px) {
+  .parent-hero { min-height: auto; padding-top: 130px; }
+  .parent-hero .hero-visual { max-width: min(78vw, 620px); }
+}
+@media (max-width: 700px) {
+  .parent-hero { padding-block: 112px 54px; gap: 26px; }
+  .parent-hero h1 { font-size: clamp(36px, 9vw, 50px); }
+  .parent-hero .hero-visual { max-width: 100%; }
+  .parent-hero .portal-frame img { aspect-ratio: 4 / 3; }
+  .trial-activity-grid { grid-template-columns: 1fr; gap: 12px; }
+  .trial-activity { padding: 20px; }
+}
